@@ -1,0 +1,3 @@
+## Linki:
+
+## Ciekawe rzeczy:
